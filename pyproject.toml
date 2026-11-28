@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "scopilot"
+version = "0.1.0"
+description = "Supply Chain Copilot - demand forecasting + inventory optimization with a natural-language analyst agent"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Udit Mishra" }]
+keywords = ["forecasting", "inventory", "supply-chain", "langgraph", "llm-agent", "retail"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scikit-learn>=1.4",
+    "pydantic>=2.5",
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "httpx>=0.26",
+    "pyyaml>=6.0",
+    "langgraph>=0.2",
+    "anthropic>=0.40",
+]
+
+[project.urls]
+Homepage = "https://github.com/krishnakm143/supplychain-copilot"
+Repository = "https://github.com/krishnakm143/supplychain-copilot"
+Issues = "https://github.com/krishnakm143/supplychain-copilot/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5", "httpx>=0.26"]
+
+[project.scripts]
+scopilot = "scopilot.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scopilot"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W"]
+ignore = ["E501", "B008", "B905", "B023"]  # closures in the simulator are invoked immediately

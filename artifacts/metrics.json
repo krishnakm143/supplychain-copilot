@@ -1,0 +1,176 @@
+{
+  "data": {
+    "rows": 87720,
+    "stockout_rate": 0.1135202918376653
+  },
+  "backtest": {
+    "ets": {
+      "MASE": 0.8936,
+      "WAPE": 0.3707,
+      "bias": 0.0224,
+      "scaled_pinball": 0.1204,
+      "coverage_80": 0.7888,
+      "n_points": 5799.0
+    },
+    "gbm": {
+      "MASE": 0.8043,
+      "WAPE": 0.3416,
+      "bias": -0.0622,
+      "scaled_pinball": 0.1205,
+      "coverage_80": 0.8184,
+      "n_points": 5799.0
+    },
+    "seasonal_naive": {
+      "MASE": 1.1398,
+      "WAPE": 0.487,
+      "bias": 0.0275,
+      "scaled_pinball": 0.1584,
+      "coverage_80": 0.7986,
+      "n_points": 5799.0
+    }
+  },
+  "selection_holdout": {
+    "auto_selected": {
+      "MASE": 0.882,
+      "WAPE": 0.3894,
+      "bias": -0.0029,
+      "scaled_pinball": 0.1323,
+      "coverage_80": 0.6759,
+      "n_points": 1447.0
+    },
+    "ets": {
+      "MASE": 0.9376,
+      "WAPE": 0.4091,
+      "bias": 0.0339,
+      "scaled_pinball": 0.1337,
+      "coverage_80": 0.7664,
+      "n_points": 1447.0
+    },
+    "gbm": {
+      "MASE": 0.8942,
+      "WAPE": 0.3864,
+      "bias": -0.038,
+      "scaled_pinball": 0.1312,
+      "coverage_80": 0.6752,
+      "n_points": 1447.0
+    },
+    "seasonal_naive": {
+      "MASE": 1.0952,
+      "WAPE": 0.4868,
+      "bias": 0.0184,
+      "scaled_pinball": 0.1569,
+      "coverage_80": 0.8093,
+      "n_points": 1447.0
+    }
+  },
+  "selection_counts": {
+    "gbm": 97,
+    "ets": 23
+  },
+  "intermittent": {
+    "ets": {
+      "MASE": 0.8851,
+      "scaled_pinball": 0.4189,
+      "coverage_80": 0.8418
+    },
+    "gbm": {
+      "MASE": 0.644,
+      "scaled_pinball": 0.3554,
+      "coverage_80": 0.8095
+    },
+    "seasonal_naive": {
+      "MASE": 1.0132,
+      "scaled_pinball": 0.5119,
+      "coverage_80": 0.8902
+    }
+  },
+  "inventory": {
+    "forecast_q@0.98": {
+      "fill_rate": 0.9343,
+      "in_stock_rate": 0.9415,
+      "avg_on_hand": 66441.625,
+      "holding_cost": 7886.2131,
+      "ordering_cost": 12525.08,
+      "lost_margin": 37080.92,
+      "total_cost": 57492.2131
+    },
+    "forecast_q@0.95": {
+      "fill_rate": 0.9326,
+      "in_stock_rate": 0.9388,
+      "avg_on_hand": 65030.0357,
+      "holding_cost": 7677.5722,
+      "ordering_cost": 12273.8,
+      "lost_margin": 38429.38,
+      "total_cost": 58380.7522
+    },
+    "history_std@0.98": {
+      "fill_rate": 0.9286,
+      "in_stock_rate": 0.9388,
+      "avg_on_hand": 63442.6071,
+      "holding_cost": 7427.1821,
+      "ordering_cost": 10433.29,
+      "lost_margin": 40948.67,
+      "total_cost": 58809.1421
+    },
+    "forecast_q@0.90": {
+      "fill_rate": 0.9296,
+      "in_stock_rate": 0.9354,
+      "avg_on_hand": 62995.5,
+      "holding_cost": 7420.6672,
+      "ordering_cost": 11850.77,
+      "lost_margin": 39902.1,
+      "total_cost": 59173.5372
+    },
+    "history_std@0.95": {
+      "fill_rate": 0.9254,
+      "in_stock_rate": 0.9366,
+      "avg_on_hand": 62528.3036,
+      "holding_cost": 7262.69,
+      "ordering_cost": 10299.31,
+      "lost_margin": 42278.82,
+      "total_cost": 59840.82
+    },
+    "forecast_q@0.80": {
+      "fill_rate": 0.9225,
+      "in_stock_rate": 0.9302,
+      "avg_on_hand": 61790.25,
+      "holding_cost": 7232.9914,
+      "ordering_cost": 11028.17,
+      "lost_margin": 43589.86,
+      "total_cost": 61851.0214
+    },
+    "history_std@0.90": {
+      "fill_rate": 0.9138,
+      "in_stock_rate": 0.9311,
+      "avg_on_hand": 61572.2143,
+      "holding_cost": 7120.09,
+      "ordering_cost": 10180.0,
+      "lost_margin": 48824.58,
+      "total_cost": 66124.67
+    },
+    "history_std@0.80": {
+      "fill_rate": 0.9139,
+      "in_stock_rate": 0.9299,
+      "avg_on_hand": 60848.7857,
+      "holding_cost": 6997.0025,
+      "ordering_cost": 10206.01,
+      "lost_margin": 49145.61,
+      "total_cost": 66348.6225
+    },
+    "naive_no_ss": {
+      "fill_rate": 0.894,
+      "in_stock_rate": 0.9167,
+      "avg_on_hand": 58551.6607,
+      "holding_cost": 6674.1391,
+      "ordering_cost": 9918.84,
+      "lost_margin": 62411.24,
+      "total_cost": 79004.2191
+    }
+  },
+  "agent_routing": {
+    "n": 30,
+    "intent_accuracy": 1.0,
+    "entity_accuracy": 1.0,
+    "misses": []
+  }
+}

@@ -1,0 +1,30 @@
+{"question": "Which SKUs will stock out in the next 2 weeks in store 3?", "intent": "stockout_risk", "sku_id": null, "store_id": 3}
+{"question": "Are we going to run out of anything at store 1 next week?", "intent": "stockout_risk", "sku_id": null, "store_id": 1}
+{"question": "What is the stockout risk for SKU-08 over the next 10 days?", "intent": "stockout_risk", "sku_id": "SKU-08", "store_id": null}
+{"question": "Which products are at risk at the Airport Plaza store?", "intent": "stockout_risk", "sku_id": null, "store_id": 3}
+{"question": "Will Frozen Pizza be out of stock in store 2 soon?", "intent": "stockout_risk", "sku_id": "SKU-14", "store_id": 2}
+{"question": "Why did the forecast for SKU-12 jump?", "intent": "explain", "sku_id": "SKU-12", "store_id": null}
+{"question": "Explain the drivers of the SKU-03 forecast in store 2", "intent": "explain", "sku_id": "SKU-03", "store_id": 2}
+{"question": "What is driving demand for sku 21 at store 4?", "intent": "explain", "sku_id": "SKU-21", "store_id": 4}
+{"question": "Why is the Trail Mix forecast dropping?", "intent": "explain", "sku_id": "SKU-08", "store_id": null}
+{"question": "What changed in the SKU-19 outlook?", "intent": "explain", "sku_id": "SKU-19", "store_id": null}
+{"question": "Forecast SKU-07 for store 2 for the next 14 days", "intent": "forecast", "sku_id": "SKU-07", "store_id": 2}
+{"question": "How many units of SKU-01 will we sell next week?", "intent": "forecast", "sku_id": "SKU-01", "store_id": null}
+{"question": "Predict demand for Paper Towels 6pk at store 1 for 4 weeks", "intent": "forecast", "sku_id": "SKU-18", "store_id": 1}
+{"question": "What do we expect to sell of SKU-25 in store 3 next month?", "intent": "forecast", "sku_id": "SKU-25", "store_id": 3}
+{"question": "Give me the demand projection for SKU 30", "intent": "forecast", "sku_id": "SKU-30", "store_id": null}
+{"question": "What if we run a 20% promo on SKU-07 in store 2?", "intent": "what_if", "sku_id": "SKU-07", "store_id": 2}
+{"question": "Simulate a 30 percent discount on SKU-10 for two weeks", "intent": "what_if", "sku_id": "SKU-10", "store_id": null}
+{"question": "If we put Dark Chocolate Bar on a 15% discount, what happens to stock in store 4?", "intent": "what_if", "sku_id": "SKU-09", "store_id": 4}
+{"question": "What-if scenario: 25% off SKU-22 at store 1", "intent": "what_if", "sku_id": "SKU-22", "store_id": 1}
+{"question": "Impact of a 10% promotion on SKU-16?", "intent": "what_if", "sku_id": "SKU-16", "store_id": null}
+{"question": "What should we reorder for store 3 today?", "intent": "reorder", "sku_id": null, "store_id": 3}
+{"question": "What is the safety stock and reorder point for SKU-20 in store 1?", "intent": "reorder", "sku_id": "SKU-20", "store_id": 1}
+{"question": "Generate purchase orders for store 2", "intent": "reorder", "sku_id": null, "store_id": 2}
+{"question": "What is the EOQ for SKU-04?", "intent": "reorder", "sku_id": "SKU-04", "store_id": null}
+{"question": "Do we need to replenish Laundry Pods at Hillcrest?", "intent": "reorder", "sku_id": "SKU-19", "store_id": 4}
+{"question": "What were the top selling SKUs in store 2 last month?", "intent": "query_data", "sku_id": null, "store_id": 2}
+{"question": "How did SKU-05 sell over the past 60 days?", "intent": "query_data", "sku_id": "SKU-05", "store_id": null}
+{"question": "Which SKUs had the most stockouts in store 3 last month?", "intent": "query_data", "sku_id": null, "store_id": 3}
+{"question": "Show sales history for SKU-13 at store 4", "intent": "query_data", "sku_id": "SKU-13", "store_id": 4}
+{"question": "Best sellers across all stores in the last 90 days", "intent": "query_data", "sku_id": null, "store_id": null}

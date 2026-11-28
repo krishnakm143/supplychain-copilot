@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    image: scopilot:latest
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - LLM_MODEL=${LLM_MODEL:-}
+    restart: unless-stopped

@@ -1,0 +1,31 @@
+sku_id,name,category,base_price,unit_cost,order_cost,holding_rate,lead_time_days,lead_time_std,intermittent
+SKU-01,Sparkling Water 12pk,beverages,9.31,6.28,51.03,0.25,9,0.95,0
+SKU-02,Cold Brew Coffee,beverages,11.46,6.5,32.12,0.25,4,0.92,0
+SKU-03,Orange Juice 1L,beverages,8.42,5.88,51.71,0.25,8,1.98,0
+SKU-04,Energy Drink,beverages,2.05,0.94,40.6,0.25,7,1.2,0
+SKU-05,Kombucha Ginger,beverages,7.71,3.95,20.47,0.25,3,1.54,1
+SKU-06,Craft Root Beer,beverages,11.88,5.8,30.7,0.25,4,1.82,1
+SKU-07,Sea Salt Chips,snacks,10.77,5.09,41.65,0.25,8,1.81,0
+SKU-08,Trail Mix,snacks,6.35,3.37,26.01,0.25,7,1.72,0
+SKU-09,Dark Chocolate Bar,snacks,9.06,5.52,47.06,0.25,10,1.16,0
+SKU-10,Pretzel Twists,snacks,13.6,6.85,46.87,0.25,4,0.95,0
+SKU-11,Protein Bar,snacks,12.06,8.28,56.16,0.25,10,0.72,0
+SKU-12,Holiday Cookie Tin,snacks,3.76,2.52,45.66,0.25,7,1.35,0
+SKU-13,Vanilla Ice Cream,frozen,1.98,1.32,38.71,0.25,9,0.98,0
+SKU-14,Frozen Pizza,frozen,1.88,0.9,58.69,0.25,7,1.49,0
+SKU-15,Veggie Dumplings,frozen,5.8,3.47,47.35,0.25,9,1.28,0
+SKU-16,Frozen Berries,frozen,13.17,5.94,50.12,0.25,5,1.72,0
+SKU-17,Dish Soap,household,1.68,1.02,51.72,0.25,10,1.59,0
+SKU-18,Paper Towels 6pk,household,3.74,2.01,57.92,0.25,7,1.36,0
+SKU-19,Laundry Pods,household,7.06,4.91,40.62,0.25,10,1.84,0
+SKU-20,Trash Bags,household,12.48,6.9,56.91,0.25,7,0.6,0
+SKU-21,Toothpaste,personal_care,4.64,3.02,47.06,0.25,5,1.44,0
+SKU-22,Shampoo,personal_care,4.04,1.87,28.52,0.25,8,1.87,0
+SKU-23,Sunscreen SPF50,personal_care,7.49,4.48,46.37,0.25,6,1.94,1
+SKU-24,Hand Soap,personal_care,3.8,1.77,36.46,0.25,5,1.65,0
+SKU-25,Olive Oil 1L,grocery,12.92,8.4,55.11,0.25,10,1.87,0
+SKU-26,Pasta 500g,grocery,4.66,2.39,27.5,0.25,7,1.35,0
+SKU-27,Basmati Rice 2kg,grocery,9.97,4.54,32.42,0.25,7,1.31,1
+SKU-28,Peanut Butter,grocery,3.89,2.31,21.59,0.25,10,1.7,0
+SKU-29,Saffron 1g,grocery,5.73,3.03,24.51,0.25,5,1.7,1
+SKU-30,Canned Tomatoes,grocery,3.11,2,55.3,0.25,8,0.8,0
